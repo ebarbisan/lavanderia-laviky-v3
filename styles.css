@@ -68,7 +68,7 @@ h3 { font-size: 1.28rem; font-weight: 800; }
 .filters button[aria-pressed="true"] { background: var(--navy); color: white; border-color: var(--navy); }
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .cards article { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 11px; overflow: hidden; background: white; }
-.cards img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--ice); }
+.cards img { width: 100%; height: 100%; object-fit: cover; background: var(--ice); }
 .card-body { padding: 17px 19px; display: flex; flex-direction: column; align-items: start; flex: 1; }
 .label { margin-bottom: 10px; border-radius: 4px; padding: 3px 7px; color: var(--navy); background: var(--ice); font-size: .72rem; font-weight: 800; }
 .label.accent { color: #922445; background: #fbe7ef; }
@@ -126,6 +126,17 @@ footer span { color: #d3e5f7; }
 /* V3: prova visual e preço de serviço na prévia local */
 nav { flex-wrap: wrap; }
 .results { background: var(--ice); padding-block: clamp(38px, 6vw, 74px); scroll-margin-top: 12px; }
+
+/* Performance: explicit image dimensions prevent layout shifts */
+img { max-width: 100%; display: block; }
+
+/* Hero image preload */
+@media (min-width: 681px) {
+  .hero-photo img {
+    will-change: transform, opacity;
+    /* Note: preload handled via HTML link rel=preload */
+  }
+}
 .results-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); align-items: stretch; }
 .result-card { margin: 0; min-width: 0; background: white; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
 .result-card img { width: 100%; height: auto; }

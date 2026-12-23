@@ -2,6 +2,19 @@ const filters = document.querySelector('.filters');
 const cards = [...document.querySelectorAll('[data-category]')];
 const status = document.querySelector('#filter-status');
 
+// Cache de referências para performance
+const refs = { filters, cards, status };
+
+// Debounce para evitar execuções desnecessárias
+function debounce(func, wait) {
+  let timeout;
+  return function executedFunction(...args) {
+    const later = () => { clearTimeout(timeout); func(...args); };
+    clearTimeout(timeout);
+    timeout = setTimeout(later, wait);
+  };
+}
+
 filters.addEventListener('click', (event) => {
   const selected = event.target.closest('button[data-filter]');
   if (!selected) return;
@@ -19,35 +32,25 @@ filters.addEventListener('click', (event) => {
   status.textContent = visible === 1 ? '1 serviço exibido.' : `${visible} serviços exibidos.`;
 });
 
+// Debounce no resize para reflow responsivo
+window.addEventListener('resize', debounce(() => {
+  // Verificar reduced-motion em tempo real
+  checkReducedMotion();
+}, 250));
 
-// Movimento decorativo: o conteúdo já está visível sem JavaScript.
-if ('IntersectionObserver' in window && 'animate' in Element.prototype) {
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let motionObserver;
-  function configureMotion() {
-    motionObserver?.disconnect();
-    if (reduceMotion.matches) return;
-    motionObserver = new IntersectionObserver((entries, observer) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        observer.unobserve(entry.target);
-        if (reduceMotion.matches || entry.target.dataset.motionPlayed === 'true') continue;
-        entry.target.dataset.motionPlayed = 'true';
-        const animation = entry.target.animate(
-          [{ transform: 'translateY(9px)', opacity: .94 }, { transform: 'translateY(0)', opacity: 1 }],
-          { duration: 280, easing: 'ease-out' }
-        );
-        const stop = () => { if (reduceMotion.matches) animation.cancel(); };
-        reduceMotion.addEventListener('change', stop);
-        const cleanup = () => reduceMotion.removeEventListener('change', stop);
-        animation.addEventListener('finish', cleanup, { once: true });
-        animation.addEventListener('cancel', cleanup, { once: true });
-      }
-    }, { threshold: .15 });
-    document.querySelectorAll('[data-laviky-reveal]').forEach((element) => motionObserver.observe(element));
-  }
-  if ('addEventListener' in reduceMotion) {
-    reduceMotion.addEventListener('change', configureMotion);
-    configureMotion();
+function checkReducedMotion() {
+  if ('matchMedia' in window) {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (reducedMotion.matches) {
+      // Desativar animações IntersectionObserver
+      document.querySelectorAll('[data-laviky-reveal]').forEach((element) => {
+        element.style.transition = 'none';
+        element.style.opacity = '1';
+        element.style.transform = 'none';
+      });
+    }
   }
 }
+
+// Verificar no carregamento inicial
+checkReducedMotion();

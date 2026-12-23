@@ -4,8 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Lavanderia Laviky em Valinhos, SP. Lavagem, passadoria especializada, cortinas, tapetes, vestidos de noiva e aluguel de toalhas.">
-  <title>Laviky Lavanderia | Lavagem e passadoria em Valinhos</title>
+  <meta name="description" content="Lavanderia Laviky em Valinhos, SP. Lavagem, passadoria especializada, cortinas, tapetes, vestidos de noiva e aluguel de toalhas."
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Laviky Lavanderia",
+    "description": "Lavagem, passadoria especializada, cortinas, tapetes, vestidos de noiva e aluguel de toalhas.",
+    "telephone": "+551938713194",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua José Ezequiel da Silva, 50",
+      "addressLocality": "Valinhos",
+      "addressRegion": "SP",
+      "postalCode": "13270-294"
+    },
+    "priceRange": "R$ 30-500"
+  }
+  </script>>
+  <title>Laviky Lavanderia | Lavagem e Passadoria em Valinhos, SP</title>
+
+  <!-- Critical performance resources -->
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:ital,wght@0,700;0,800;0,900;1,800&display=swap" as="style">
+  <link rel="preload" href="assets/roupas.jpg" as="image">
+
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
 </head>
@@ -13,11 +37,16 @@
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top"><div class="wrap bar">
   <a href="#inicio" class="brand"><img src="assets/logo-menu.png" alt="Laviky Lavanderia" width="156" height="69"></a>
-  <nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#antes-depois">Antes e depois</a><a href="#sustentabilidade">Sustentabilidade</a><a href="#delivery">Delivery</a><a href="#contato">Contato</a></nav>
+  <nav aria-label="Navegação principal"><a href="#servicos" aria-label="Ir à seção de serviços">Serviços</a><a href="#antes-depois" aria-label="Ir à seção de antes e depois">Antes e depois</a><a href="#sustentabilidade" aria-label="Ir à seção de sustentabilidade">Sustentabilidade</a><a href="#delivery" aria-label="Ir à seção de delivery">Delivery</a><a href="#contato" aria-label="Ir à seção de contato">Contato</a></nav>
   <a class="button compact" href="https://wa.me/5519992752786" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-description">Pedir orçamento <span aria-hidden="true">↗</span></a>
 </div></header>
 <span hidden id="new-tab-description">Abre em nova aba.</span>
 <span hidden id="call-description">Abre o aplicativo de chamadas, se disponível.</span>
+
+<!-- Accessibility improvements aria labels -->
+<a class="button compact" href="https://wa.me/5519992752786" target="_blank" rel="noopener noreferrer" aria-label="Pedir orçamento no WhatsApp">
+  Pedir orçamento
+</a>
 <main id="conteudo">
   <section class="hero" id="inicio" aria-labelledby="hero-title"><div class="wrap hero-grid">
     <div class="intro"><p class="tag"><i></i> Lavanderia em Valinhos, SP</p>
@@ -25,7 +54,7 @@
       <p class="lede">Lavagem e passadoria especializada, da camisa social ao vestido de noiva. Consulte também o delivery da Laviky.</p>
       <div class="actions"><a class="button light" href="https://wa.me/5519992752786?text=Ol%C3%A1%2C%20Laviky!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-description">Orçamento no WhatsApp <span aria-hidden="true">↗</span></a><a class="button ghost" href="#antes-depois">Ver antes e depois <span aria-hidden="true">↓</span></a></div>
     </div>
-    <figure class="hero-photo"><img src="assets/roupas.jpg" alt="Roupas organizadas em cabides de madeira" fetchpriority="high"><span class="rings" aria-hidden="true"></span><figcaption><b>Laviky Lavanderia</b><span>Valinhos • São Paulo</span></figcaption></figure>
+    <figure class="hero-photo"><img src="assets/roupas.jpg" alt="Roupas organizadas em cabides de madeira na Laviky Lavanderia" fetchpriority="high"><span class="rings" aria-hidden="true"></span><figcaption><b>Laviky Lavanderia</b><span>Valinhos • São Paulo</span></figcaption></figure>
   </div></section>
   <div class="quick"><div class="wrap quick-grid"><a href="#servicos"><b>01</b> Lavagem e passadoria</a><a href="#delivery"><b>02</b> Consulte o delivery</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Lavanderia%20Laviky%20Rua%20Jos%C3%A9%20Ezequiel%20da%20Silva%2050%20Valinhos" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-description"><b>03</b> Como chegar <span aria-hidden="true">↗</span></a></div></div>
   <section class="wrap services" id="servicos" aria-labelledby="services-title">
@@ -37,7 +66,7 @@
       <article data-category="casa"><img src="assets/cortinas.jpg" alt="Arte da Laviky sobre limpeza de cortinas" loading="lazy"><div class="card-body"><span class="label">Casa</span><h3>Cortinas</h3><p>Limpeza e higienização. Consulte a retirada e a reinstalação da cortina.</p><a href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Quero%20consultar%20a%20limpeza%20de%20cortinas." target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-description">Consultar cortinas ↗</a></div></article>
       <article data-category="roupas"><img src="assets/noiva.jpg" alt="Arte de campanha da Laviky sobre lavagem de vestidos de noiva" loading="lazy"><div class="card-body"><span class="label">Peças especiais</span><h3>Vestidos de noiva</h3><p>Cuide do seu vestido após o grande dia. A lavagem sai <strong>a partir de R$ 160,00</strong>. Consulte o orçamento para a sua peça.</p><a href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Quero%20consultar%20a%20lavagem%20de%20um%20vestido%20de%20noiva." target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-description">Consultar vestidos ↗</a></div></article>
       <article data-category="empresas"><img src="assets/toalhas.jpg" alt="Arte da Laviky sobre aluguel de toalhas para barbearias e salões" loading="lazy"><div class="card-body"><span class="label accent">Empresas</span><h3>Aluguel de toalhas</h3><p>Para barbearias e salões de beleza. Consulte cores, quantidade e disponibilidade.</p><a href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Quero%20consultar%20o%20aluguel%20de%20toalhas." target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-description">Consultar aluguel ↗</a></div></article>
-      <article data-category="casa"><div class="rug-highlight" aria-hidden="true"><span>Limpeza e higienização</span><strong>R$ 35,00/m²</strong><small>Tapetes</small></div><div class="card-body"><span class="label">Casa</span><h3>Tapetes e itens da casa</h3><p><strong class="service-price">R$ 35,00/m² para tapetes</strong>. Envie as medidas para consultar o orçamento. Para edredons, almofadas e outros itens, consulte pelo WhatsApp.</p><a href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Quero%20consultar%20a%20limpeza%20de%20um%20tapete.%20Vou%20enviar%20as%20medidas." target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-description">Consultar tapetes ↗</a><details class="campaign-archive"><summary>Ver arte anterior (valor antigo)</summary><p>O preço impresso nesta campanha não está mais vigente.</p><img src="assets/tapetes.jpg" alt="Arte histórica de limpeza de tapetes com preço já vencido" width="1000" height="1000" loading="lazy"></details></div></article>
+      <article data-category="casa"><div class="rug-highlight" aria-hidden="true"><span>Limpeza e higienização</span><strong>R$ 35,00/m²</strong><small>Tapetes</small></div><div class="card-body"><span class="label">Casa</span><h3>Tapetes e itens da casa</h3><p><strong class="service-price">R$ 35,00/m² para tapetes</strong>. Envie as medidas para consultar o orçamento. Para edredons, almofadas e outros itens, consulte pelo WhatsApp.</p><a href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Quero%20consultar%20a%20limpeza%20de%20um%20tapete.%20Vou%20enviar%20as%20medidas." target="_blank" rel="noopener noreferrer" aria-label="Consultar limpeza de tapetes">Consultar tapetes ↗</a><details class="campaign-archive"><summary>Ver arte anterior (valor antigo)</summary><p>O preço impresso nesta campanha não está mais vigente.</p><img src="assets/tapetes.jpg" alt="Arte histórica mostrando preço anterior de limpeza de tapetes" width="1000" height="1000" loading="lazy"></details></div></article>
       <article data-category="roupas"><img src="assets/passadoria.jpg" alt="Arte da Laviky sobre serviço de passadoria" loading="lazy"><div class="card-body"><span class="label">Roupas</span><h3>Passadoria especializada</h3><p>Informe quais peças precisam ser passadas e confirme o prazo com a lavanderia.</p><a href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Quero%20consultar%20o%20servi%C3%A7o%20de%20passadoria." target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-description">Consultar passadoria ↗</a></div></article>
     </div>
   </section>
@@ -47,16 +76,16 @@
       <div class="section-head" data-laviky-reveal><div><p class="tag"><i></i> Trabalhos da Laviky</p><h2 id="results-title">Antes e depois</h2></div><p>Veja como chegaram e como ficaram. Quer saber o que dá para fazer pela sua peça? Envie uma foto pelo WhatsApp.</p></div>
       <div class="results-grid">
         <figure class="result-card">
-          <div class="result-media"><img src="assets/antes-e-depois-tenis1.jpg" width="720" height="1280" loading="lazy" decoding="async" alt="Tênis rosa antes e depois da limpeza, com o solado mais claro no resultado."></div>
-          <figcaption><h3>Tênis rosa</h3><a class="result-link" href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20limpeza%20de%20um%20par%20de%20t%C3%AAnis." aria-label="Pedir orçamento: Tênis rosa" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-description">Pedir orçamento <span aria-hidden="true">↗</span></a></figcaption>
+          <div class="result-media"><img src="assets/antes-e-depois-tenis1.jpg" width="720" height="1280" loading="lazy" decoding="async" alt="Tênis rosa: serviço de limpeza antes e depois"></div>
+          <figcaption><h3>Tênis rosa</h3><a class="result-link" href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20limpeza%20de%20um%20par%20de%20t%C3%AAnis." aria-label="Pedir orçamento: Tênis rosa" target="_blank" rel="noopener noreferrer">Pedir orçamento <span aria-hidden="true">↗</span></a></figcaption>
         </figure>
         <figure class="result-card">
-          <div class="result-media"><img src="assets/antes-e-depois-tenis2.jpg" width="720" height="1280" loading="lazy" decoding="async" alt="Tênis esportivo verde antes e depois da limpeza, com menos marcas na parte frontal."></div>
-          <figcaption><h3>Tênis esportivo</h3><a class="result-link" href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20limpeza%20de%20t%C3%AAnis%20esportivo." aria-label="Pedir orçamento: Tênis esportivo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-description">Pedir orçamento <span aria-hidden="true">↗</span></a></figcaption>
+          <div class="result-media"><img src="assets/antes-e-depois-tenis2.jpg" width="720" height="1280" loading="lazy" decoding="async" alt="Tênis esportivo verde: serviço de limpeza antes e depois"></div>
+          <figcaption><h3>Tênis esportivo</h3><a class="result-link" href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20limpeza%20de%20t%C3%AAnis%20esportivo." aria-label="Pedir orçamento: Tênis esportivo" target="_blank" rel="noopener noreferrer">Pedir orçamento <span aria-hidden="true">↗</span></a></figcaption>
         </figure>
         <figure class="result-card">
-          <div class="result-media"><img src="assets/antes-e-depois-bebeconforto.jpg" width="720" height="1280" loading="lazy" decoding="async" alt="Assento de bebê conforto cinza antes e depois da limpeza."></div>
-          <figcaption><h3>Bebê conforto</h3><a class="result-link" href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20limpeza%20de%20beb%C3%AA%20conforto." aria-label="Pedir orçamento: Bebê conforto" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-description">Pedir orçamento <span aria-hidden="true">↗</span></a></figcaption>
+          <div class="result-media"><img src="assets/antes-e-depois-bebeconforto.jpg" width="720" height="1280" loading="lazy" decoding="async" alt="Assento de bebê conforto: serviço de limpeza antes e depois"></div>
+          <figcaption><h3>Bebê conforto</h3><a class="result-link" href="https://wa.me/5519992752786?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20limpeza%20de%20beb%C3%AA%20conforto." aria-label="Pedir orçamento: Bebê conforto" target="_blank" rel="noopener noreferrer">Pedir orçamento <span aria-hidden="true">↗</span></a></figcaption>
         </figure>
       </div>
     </div>
