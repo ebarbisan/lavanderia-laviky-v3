@@ -137,6 +137,7 @@ img { max-width: 100%; display: block; }
     /* Note: preload handled via HTML link rel=preload */
   }
 }
+
 .results-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); align-items: stretch; }
 .result-card { margin: 0; min-width: 0; background: white; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
 .result-card img { width: 100%; height: auto; }

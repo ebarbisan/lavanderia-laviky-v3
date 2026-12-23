@@ -43,14 +43,11 @@ O azul-gelo `#EDF5FB` é um tom de apoio escolhido para o site. Os títulos em c
 | `public/laviky/` | Imagens. Atualizar referências para `/laviky/nome-do-arquivo`. |
 
 Ao migrar o HTML para JSX, converta `class` para `className` e leve o filtro para o estado do componente. A versão estática usa links de WhatsApp, telefone, Instagram e Google. Os cliques abrem os canais correspondentes para o visitante.
-
-
 ## Prévia de apresentação V3 · 10/12/2026
 Abra `index.html` diretamente no navegador. Esta versão local tem `noindex,nofollow`; não publicar sem confirmar contatos, condições comerciais, autorização de uso das imagens e hospedagem.
-- Os preços vigentes ficam em texto no HTML para poder atualizá-los sem editar a fotografia. Vestidos de noiva a partir de R$ 160,00 e limpeza de tapetes R$ 35,00/m². A arte de tapetes com preço vencido fica preservada em “Ver arte anterior (valor antigo)”.
+- Os preços vigentes ficam em texto no HTML para poder atualizá-los sem editar a fotografia. Vestidos de noiva a partir de R$ 160,00 e limpeza de tapetes R$ 35,00/m². A arte de tapetes com preço vencido fica preservada em "Ver arte anterior (valor antigo)".
 - Para adicionar um antes e depois, copie um bloco `figure.result-card` dentro de `#antes-depois`, coloque a imagem em `assets/` e atualize o arquivo, o texto alternativo, as dimensões, o título e a mensagem do WhatsApp. Para substituir, atualize o mesmo bloco; não é preciso mexer no JavaScript.
 - As três fotos atuais funcionam sem carrossel, bibliotecas ou carregamento externo. Revisar etiquetas identificáveis nas fotos e os dados impressos das capas antes de autorizar a publicação.
-
 
 ## Navegação, sustentabilidade e referências · 10/12/2026
 - Links web externos usam `target="_blank" rel="noopener noreferrer"` e `aria-describedby="new-tab-description"`. Links internos de seção continuam sem target. O telefone usa `tel:`, com indicação de que a discagem depende do aplicativo configurado.
